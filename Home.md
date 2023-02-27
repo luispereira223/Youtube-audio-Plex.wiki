@@ -1,4 +1,4 @@
-# Hi everyone! This is my first repo and wanted to share this project I've been working on. 
+# Discord chat based spotify audio downloader and media player. 
 ### Feel free to update this code to your liking and let me know your thoughts on it
 
 # What does this repo do?
@@ -42,7 +42,13 @@ For plex watch this video -> [Click here](https://www.youtube.com/watch?v=F7WveU
 it has the same concepts of Navidrome
 
 Lastly you will also need to port forward in order to access your music outside your Lan
-There are many videos on how to do this on youtube so you can check it there
+There are many videos on how to do this on YouTube so you can check it there
+
+
+## How can I install the docker file?
+
+Go to the directory of the files you downloaded and type in this code
+`docker build -t name .`
 
 
 ##   - **IMPORTANT EDITING THE MAIN.PY FILE** - 
