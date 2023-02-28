@@ -1,5 +1,18 @@
 # Discord chat based spotify audio downloader and media player. 
+
+***
+
+![preview](https://user-images.githubusercontent.com/92952654/221983109-e445aa45-8808-4bfb-ac76-32b57b527769.png)
+
 ### Feel free to update this code to your liking and let me know your thoughts on it
+
+
+
+
+
+
+
+
 
 # What does this repo do?
 Quite simply, this repo Downloads music based on discord chat input from youtube and sends it to your plex Music Media server to listen to
