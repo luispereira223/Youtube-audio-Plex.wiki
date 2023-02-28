@@ -2,7 +2,7 @@
 
 ***
 
-![preview](https://user-images.githubusercontent.com/92952654/221983109-e445aa45-8808-4bfb-ac76-32b57b527769.png)
+![preview2](https://user-images.githubusercontent.com/92952654/221983898-4c298421-b892-4ef4-bcbf-2e0330ba244d.png)
 
 ### Feel free to update this code to your liking and let me know your thoughts on it
 
